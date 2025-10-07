@@ -34,4 +34,5 @@ for port in range(start_port, end_port + 1):
 # Print finishing formatting
 print("-" * 60)
 print("Scanning finished at: " + str(datetime.now()))
+
 print("-" * 60)
